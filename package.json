@@ -1,0 +1,31 @@
+{
+  "name": "blog2026",
+  "version": "1.0.0",
+  "description": "A simple static personal blog — plain HTML, CSS and JavaScript, no build step.",
+  "scripts": {
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "happo": "happo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/treeforever/Blog2026.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/treeforever/Blog2026/issues"
+  },
+  "homepage": "https://github.com/treeforever/Blog2026#readme",
+  "devDependencies": {
+    "@storybook/html-vite": "^11.0.6",
+    "happo": "^7.12.1",
+    "storybook": "^11.0.6",
+    "vite": "^8.4.4"
+  },
+  "private": true,
+  "engines": {
+    "node": "^22.18.0 || >=24.0.0"
+  }
+}
