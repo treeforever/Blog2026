@@ -1,0 +1,33 @@
+name: Happo
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  happo:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # Lets `happo` sign in with the job's OIDC token; no Happo secrets needed.
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Screenshot the PR's own head commit, not GitHub's merge commit.
+          ref: ${{ github.event.pull_request.head.sha || github.ref }}
+          fetch-depth: 100
+
+      - name: Fetch main branch
+        if: github.ref != 'refs/heads/main'
+        run: git fetch origin main:main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - run: npx happo

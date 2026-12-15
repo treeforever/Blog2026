@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lessons from building a design system — Your Name</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container" aria-label="Main">
+      <a href="../index.html" class="logo">Your Name</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../index.html#work">Work</a></li>
+        <li><a href="../index.html#blog">Blog</a></li>
+        <li><a href="../index.html#subscribe">Subscribe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="post">
+    <article class="container">
+      <a class="back-link" href="../index.html#blog">← All posts</a>
+      <h1>Lessons from building a design system</h1>
+      <p class="post-meta"><time datetime="2026-11-22">November 22, 2026</time> · 5 min read</p>
+
+      <div class="post-content">
+        <p>Last year I helped build a component library from scratch for a team of about thirty engineers and designers. It's now used across four products. Here are five things I wish I'd known on day one.</p>
+
+        <h2>1. Name tokens by purpose, not by value</h2>
+        <p>Our first color tokens were called things like <code>orange-500</code>. That's fine as a palette, but components should reference <em>intent</em>: <code>color-action-primary</code>, <code>color-text-muted</code>. When the brand color changed six months later, we updated one line instead of four hundred.</p>
+
+        <h2>2. Start with the boring components</h2>
+        <p>It's tempting to start with the flashy date picker. Don't. Buttons, inputs, and typography get used everywhere — getting them right earns trust, and trust is what gets teams to adopt the system.</p>
+
+        <h2>3. Documentation <em>is</em> the product</h2>
+        <p>A component nobody can find or understand might as well not exist. Every component got a live example, a props table, and a short "when to use / when not to use" section before it was considered done.</p>
+
+        <h2>4. Test what it looks like, not just what it does</h2>
+        <p>Unit tests caught logic bugs, but the bugs people actually complained about were visual: a padding change that broke a layout three products away. Adding visual regression tests to every pull request made those regressions visible <em>before</em> merge.</p>
+
+        <h2>5. Adoption is a people problem</h2>
+        <blockquote>The best design system is the one people actually use.</blockquote>
+        <p>We held office hours, paired with product teams on migrations, and celebrated every team that switched over. That did more for adoption than any technical decision.</p>
+
+        <p>If you're starting a design system, I'd love to hear how it's going — find me on the links below.</p>
+      </div>
+
+      <nav class="post-nav" aria-label="More posts">
+        <a href="hello-world.html">← Newer: Hello, world</a>
+        <a href="slow-mornings.html">Older: The case for slow mornings →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year">2026</span> Your Name</span>
+      <div class="socials">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
