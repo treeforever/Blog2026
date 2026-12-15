@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Notes & Work</title>
+  <meta name="description" content="Personal blog and portfolio: writing about design, code, and making things." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container" aria-label="Main">
+      <a href="#about" class="logo">Your Name</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#subscribe">Subscribe</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== About / Self introduction ===== -->
+    <section id="about" class="hero">
+      <div class="container">
+        <div>
+          <p class="eyebrow">Hello, I'm</p>
+          <h1>Your Name</h1>
+          <p class="lead">
+            I'm a software engineer and designer who loves building thoughtful,
+            well-crafted products. This is where I share what I'm working on,
+            what I'm learning, and the occasional half-baked idea.
+          </p>
+          <ul class="about-facts">
+            <li>📍 Based in New York</li>
+            <li>💻 Front-end &amp; design systems</li>
+            <li>📷 Weekend photographer</li>
+            <li>☕ Pour-over enthusiast</li>
+          </ul>
+          <div class="btn-row">
+            <a href="#blog" class="btn">Read the blog</a>
+            <a href="#work" class="btn secondary">See my work</a>
+          </div>
+        </div>
+        <div class="avatar" aria-hidden="true">YN</div>
+      </div>
+    </section>
+
+    <!-- ===== Gallery of work ===== -->
+    <section id="work">
+      <div class="container">
+        <p class="eyebrow">Gallery</p>
+        <h2>Selected work</h2>
+        <p class="section-intro">A few projects I've built, designed, or photographed over the past couple of years.</p>
+
+        <div class="gallery-filters" role="group" aria-label="Filter work">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="code">Code</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="photo">Photography</button>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="work-card" data-category="code">
+            <div class="work-thumb" style="background: linear-gradient(135deg, #a5b4fc, #6366f1);">⌘</div>
+            <div class="work-body">
+              <span class="tag">Code</span>
+              <h3>Component Library</h3>
+              <p>An accessible React component kit with 40+ components and full visual test coverage.</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="design">
+            <div class="work-thumb" style="background: linear-gradient(135deg, #fecaca, #f97316);">◐</div>
+            <div class="work-body">
+              <span class="tag">Design</span>
+              <h3>Habit Tracker App</h3>
+              <p>Mobile app concept focused on gentle nudges instead of streak anxiety.</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="photo">
+            <div class="work-thumb" style="background: linear-gradient(160deg, #fde68a, #0ea5e9);">🌅</div>
+            <div class="work-body">
+              <span class="tag">Photography</span>
+              <h3>Coastlines</h3>
+              <p>A photo series from a slow trip along the Atlantic coast.</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="code">
+            <div class="work-thumb" style="background: linear-gradient(135deg, #bbf7d0, #059669);">{ }</div>
+            <div class="work-body">
+              <span class="tag">Code</span>
+              <h3>Recipe CLI</h3>
+              <p>A tiny command-line tool that scales recipes and converts units.</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="design">
+            <div class="work-thumb" style="background: linear-gradient(135deg, #f5d0fe, #a21caf);">✦</div>
+            <div class="work-body">
+              <span class="tag">Design</span>
+              <h3>Brand Refresh</h3>
+              <p>Logo, type, and color system for a neighborhood bookstore.</p>
+            </div>
+          </article>
+          <article class="work-card" data-category="photo">
+            <div class="work-thumb" style="background: linear-gradient(160deg, #cbd5e1, #334155);">🏙️</div>
+            <div class="work-body">
+              <span class="tag">Photography</span>
+              <h3>City After Dark</h3>
+              <p>Night walks through the city, shot on a 35mm prime.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Blog posts ===== -->
+    <section id="blog">
+      <div class="container">
+        <p class="eyebrow">Blog</p>
+        <h2>Latest posts</h2>
+        <p class="section-intro">Writing about code, design, and the process of making things.</p>
+
+        <div class="post-list">
+          <a class="post-card" href="posts/hello-world.html">
+            <time datetime="2026-12-10">Dec 10, 2026</time>
+            <div>
+              <h3>Hello, world: why I'm starting a blog</h3>
+              <p>After years of drafting posts in my notes app and never publishing them, I'm finally giving myself a place to think out loud.</p>
+              <span class="read-more">Read post →</span>
+            </div>
+          </a>
+          <a class="post-card" href="posts/design-systems.html">
+            <time datetime="2026-11-22">Nov 22, 2026</time>
+            <div>
+              <h3>Lessons from building a design system</h3>
+              <p>Five things I wish I'd known before starting a component library — from naming tokens to getting buy-in.</p>
+              <span class="read-more">Read post →</span>
+            </div>
+          </a>
+          <a class="post-card" href="posts/slow-mornings.html">
+            <time datetime="2026-10-05">Oct 5, 2026</time>
+            <div>
+              <h3>The case for slow mornings</h3>
+              <p>How a phone-free first hour changed my focus, my creativity, and my relationship with coffee.</p>
+              <span class="read-more">Read post →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Email subscribe ===== -->
+    <section id="subscribe">
+      <div class="container">
+        <div class="subscribe-box">
+          <p class="eyebrow">Newsletter</p>
+          <h2>Get new posts in your inbox</h2>
+          <p class="section-intro">One email when a new post goes up. No spam, unsubscribe anytime.</p>
+          <form class="subscribe-form" novalidate>
+            <label for="email" class="visually-hidden">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+            <button type="submit" class="btn">Subscribe</button>
+          </form>
+          <p class="form-message" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>© <span id="year">2026</span> Your Name</span>
+      <div class="socials">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
